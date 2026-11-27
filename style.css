@@ -1,0 +1,20 @@
+
+body {
+    background-color: white;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.quadro {
+    border: 1px solid black;
+    padding: 30px;
+    background-color: white;
+}
+
+#relogio {
+    font-size: 50px;
+    color: black;
+}
